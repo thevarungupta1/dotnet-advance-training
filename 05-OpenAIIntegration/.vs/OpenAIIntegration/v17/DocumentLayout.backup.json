@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\#Training\\training-dotnet-migration\\class6\\Session10-OpenAIIntegration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3CEFF0-F691-482E-9DDF-8C3631AECD05}|src\\OpenAIIntegration.Api\\OpenAIIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session10-openaiintegration\\src\\openaiintegration.api\\services\\semanticsearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3CEFF0-F691-482E-9DDF-8C3631AECD05}|src\\OpenAIIntegration.Api\\OpenAIIntegration.Api.csproj|solutionrelative:src\\openaiintegration.api\\services\\semanticsearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3CEFF0-F691-482E-9DDF-8C3631AECD05}|src\\OpenAIIntegration.Api\\OpenAIIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session10-openaiintegration\\src\\openaiintegration.api\\services\\embeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3CEFF0-F691-482E-9DDF-8C3631AECD05}|src\\OpenAIIntegration.Api\\OpenAIIntegration.Api.csproj|solutionrelative:src\\openaiintegration.api\\services\\embeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3CEFF0-F691-482E-9DDF-8C3631AECD05}|src\\OpenAIIntegration.Api\\OpenAIIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session10-openaiintegration\\src\\openaiintegration.api\\endpoints\\chatendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3CEFF0-F691-482E-9DDF-8C3631AECD05}|src\\OpenAIIntegration.Api\\OpenAIIntegration.Api.csproj|solutionrelative:src\\openaiintegration.api\\endpoints\\chatendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD3CEFF0-F691-482E-9DDF-8C3631AECD05}|src\\OpenAIIntegration.Api\\OpenAIIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session10-openaiintegration\\src\\openaiintegration.api\\services\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD3CEFF0-F691-482E-9DDF-8C3631AECD05}|src\\OpenAIIntegration.Api\\OpenAIIntegration.Api.csproj|solutionrelative:src\\openaiintegration.api\\services\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SemanticSearchService.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session10-OpenAIIntegration\\src\\OpenAIIntegration.Api\\Services\\SemanticSearchService.cs",
+              "RelativeDocumentMoniker": "src\\OpenAIIntegration.Api\\Services\\SemanticSearchService.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session10-OpenAIIntegration\\src\\OpenAIIntegration.Api\\Services\\SemanticSearchService.cs",
+              "RelativeToolTip": "src\\OpenAIIntegration.Api\\Services\\SemanticSearchService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAowDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:37:41.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatEndpoints.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session10-OpenAIIntegration\\src\\OpenAIIntegration.Api\\Endpoints\\ChatEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\OpenAIIntegration.Api\\Endpoints\\ChatEndpoints.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session10-OpenAIIntegration\\src\\OpenAIIntegration.Api\\Endpoints\\ChatEndpoints.cs",
+              "RelativeToolTip": "src\\OpenAIIntegration.Api\\Endpoints\\ChatEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:29:00.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmbeddingService.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session10-OpenAIIntegration\\src\\OpenAIIntegration.Api\\Services\\EmbeddingService.cs",
+              "RelativeDocumentMoniker": "src\\OpenAIIntegration.Api\\Services\\EmbeddingService.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session10-OpenAIIntegration\\src\\OpenAIIntegration.Api\\Services\\EmbeddingService.cs",
+              "RelativeToolTip": "src\\OpenAIIntegration.Api\\Services\\EmbeddingService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T10:13:33.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IEmbeddingService.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session10-OpenAIIntegration\\src\\OpenAIIntegration.Api\\Services\\IEmbeddingService.cs",
+              "RelativeDocumentMoniker": "src\\OpenAIIntegration.Api\\Services\\IEmbeddingService.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session10-OpenAIIntegration\\src\\OpenAIIntegration.Api\\Services\\IEmbeddingService.cs",
+              "RelativeToolTip": "src\\OpenAIIntegration.Api\\Services\\IEmbeddingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T09:57:02.008Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

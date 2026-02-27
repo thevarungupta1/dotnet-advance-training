@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\#Training\\training-dotnet-migration\\class6\\Session9-AIEnterprise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F2A3B4-C5D6-7890-EF12-345678901234}|src\\AIEnterprise.Api\\AIEnterprise.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session9-aienterprise\\src\\aienterprise.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F2A3B4-C5D6-7890-EF12-345678901234}|src\\AIEnterprise.Api\\AIEnterprise.Api.csproj|solutionrelative:src\\aienterprise.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F2A3B4-C5D6-7890-EF12-345678901234}|src\\AIEnterprise.Api\\AIEnterprise.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session9-aienterprise\\src\\aienterprise.api\\endpoints\\predictendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F2A3B4-C5D6-7890-EF12-345678901234}|src\\AIEnterprise.Api\\AIEnterprise.Api.csproj|solutionrelative:src\\aienterprise.api\\endpoints\\predictendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2A3B4C5-D6E7-8901-F123-456789012345}|src\\TrainModel\\TrainModel.csproj|f:\\#training\\training-dotnet-migration\\class6\\session9-aienterprise\\src\\trainmodel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2A3B4C5-D6E7-8901-F123-456789012345}|src\\TrainModel\\TrainModel.csproj|solutionrelative:src\\trainmodel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F2A3B4-C5D6-7890-EF12-345678901234}|src\\AIEnterprise.Api\\AIEnterprise.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session9-aienterprise\\src\\aienterprise.api\\models\\modeloutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F2A3B4-C5D6-7890-EF12-345678901234}|src\\AIEnterprise.Api\\AIEnterprise.Api.csproj|solutionrelative:src\\aienterprise.api\\models\\modeloutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1F2A3B4-C5D6-7890-EF12-345678901234}|src\\AIEnterprise.Api\\AIEnterprise.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session9-aienterprise\\src\\aienterprise.api\\models\\modelinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1F2A3B4-C5D6-7890-EF12-345678901234}|src\\AIEnterprise.Api\\AIEnterprise.Api.csproj|solutionrelative:src\\aienterprise.api\\models\\modelinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session9-AIEnterprise\\src\\AIEnterprise.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\AIEnterprise.Api\\Program.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session9-AIEnterprise\\src\\AIEnterprise.Api\\Program.cs",
+              "RelativeToolTip": "src\\AIEnterprise.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:44:07.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PredictEndpoints.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session9-AIEnterprise\\src\\AIEnterprise.Api\\Endpoints\\PredictEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\AIEnterprise.Api\\Endpoints\\PredictEndpoints.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session9-AIEnterprise\\src\\AIEnterprise.Api\\Endpoints\\PredictEndpoints.cs",
+              "RelativeToolTip": "src\\AIEnterprise.Api\\Endpoints\\PredictEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:44:03.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session9-AIEnterprise\\src\\TrainModel\\Program.cs",
+              "RelativeDocumentMoniker": "src\\TrainModel\\Program.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session9-AIEnterprise\\src\\TrainModel\\Program.cs",
+              "RelativeToolTip": "src\\TrainModel\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:14:35.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ModelOutput.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session9-AIEnterprise\\src\\AIEnterprise.Api\\Models\\ModelOutput.cs",
+              "RelativeDocumentMoniker": "src\\AIEnterprise.Api\\Models\\ModelOutput.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session9-AIEnterprise\\src\\AIEnterprise.Api\\Models\\ModelOutput.cs",
+              "RelativeToolTip": "src\\AIEnterprise.Api\\Models\\ModelOutput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:12:37.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ModelInput.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session9-AIEnterprise\\src\\AIEnterprise.Api\\Models\\ModelInput.cs",
+              "RelativeDocumentMoniker": "src\\AIEnterprise.Api\\Models\\ModelInput.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session9-AIEnterprise\\src\\AIEnterprise.Api\\Models\\ModelInput.cs",
+              "RelativeToolTip": "src\\AIEnterprise.Api\\Models\\ModelInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T07:12:02.961Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

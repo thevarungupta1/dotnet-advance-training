@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0794CE92-2C13-4732-891B-D3B178CF1501}|src\\CicdDemo.Api\\CicdDemo.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session12-cicd\\src\\cicddemo.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0794CE92-2C13-4732-891B-D3B178CF1501}|src\\CicdDemo.Api\\CicdDemo.Api.csproj|solutionrelative:src\\cicddemo.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39FAD3C7-09C1-4019-B4A6-DEE398C4DAEB}|tests\\CicdDemo.Tests\\CicdDemo.Tests.csproj|f:\\#training\\training-dotnet-migration\\class6\\session12-cicd\\tests\\cicddemo.tests\\apitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39FAD3C7-09C1-4019-B4A6-DEE398C4DAEB}|tests\\CicdDemo.Tests\\CicdDemo.Tests.csproj|solutionrelative:tests\\cicddemo.tests\\apitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0794CE92-2C13-4732-891B-D3B178CF1501}|src\\CicdDemo.Api\\CicdDemo.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session12-cicd\\src\\cicddemo.api\\appsettings.staging.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0794CE92-2C13-4732-891B-D3B178CF1501}|src\\CicdDemo.Api\\CicdDemo.Api.csproj|solutionrelative:src\\cicddemo.api\\appsettings.staging.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0794CE92-2C13-4732-891B-D3B178CF1501}|src\\CicdDemo.Api\\CicdDemo.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session12-cicd\\src\\cicddemo.api\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0794CE92-2C13-4732-891B-D3B178CF1501}|src\\CicdDemo.Api\\CicdDemo.Api.csproj|solutionrelative:src\\cicddemo.api\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0794CE92-2C13-4732-891B-D3B178CF1501}|src\\CicdDemo.Api\\CicdDemo.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session12-cicd\\src\\cicddemo.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0794CE92-2C13-4732-891B-D3B178CF1501}|src\\CicdDemo.Api\\CicdDemo.Api.csproj|solutionrelative:src\\cicddemo.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0794CE92-2C13-4732-891B-D3B178CF1501}|src\\CicdDemo.Api\\CicdDemo.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session12-cicd\\src\\cicddemo.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0794CE92-2C13-4732-891B-D3B178CF1501}|src\\CicdDemo.Api\\CicdDemo.Api.csproj|solutionrelative:src\\cicddemo.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiTests.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\tests\\CicdDemo.Tests\\ApiTests.cs",
+              "RelativeDocumentMoniker": "tests\\CicdDemo.Tests\\ApiTests.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\tests\\CicdDemo.Tests\\ApiTests.cs",
+              "RelativeToolTip": "tests\\CicdDemo.Tests\\ApiTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T08:31:33.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\src\\CicdDemo.Api\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\CicdDemo.Api\\Dockerfile",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\src\\CicdDemo.Api\\Dockerfile",
+              "RelativeToolTip": "src\\CicdDemo.Api\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-27T08:31:29.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Staging.json",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\src\\CicdDemo.Api\\appsettings.Staging.json",
+              "RelativeDocumentMoniker": "src\\CicdDemo.Api\\appsettings.Staging.json",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\src\\CicdDemo.Api\\appsettings.Staging.json",
+              "RelativeToolTip": "src\\CicdDemo.Api\\appsettings.Staging.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-27T08:28:34.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\src\\CicdDemo.Api\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "src\\CicdDemo.Api\\appsettings.Production.json",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\src\\CicdDemo.Api\\appsettings.Production.json",
+              "RelativeToolTip": "src\\CicdDemo.Api\\appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-27T08:28:33.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\src\\CicdDemo.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\CicdDemo.Api\\appsettings.Development.json",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\src\\CicdDemo.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\CicdDemo.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-27T08:28:31.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\src\\CicdDemo.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\CicdDemo.Api\\Program.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session12-CICD\\src\\CicdDemo.Api\\Program.cs",
+              "RelativeToolTip": "src\\CicdDemo.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T08:24:46.835Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

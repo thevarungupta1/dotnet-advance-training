@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\endpoints\\secureendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\endpoints\\secureendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\endpoints\\authendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\endpoints\\authendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\authorization\\reportownerrequirement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\authorization\\reportownerrequirement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\endpoints\\vulnerableendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\endpoints\\vulnerableendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\services\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\services\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|f:\\#training\\training-dotnet-migration\\class6\\session6-security\\src\\secureapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1D2E3F4-A5B6-7890-CDEF-123456789012}|src\\SecureApi\\SecureApi.csproj|solutionrelative:src\\secureapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\SecureApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-25T09:51:20.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Program.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Program.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Program.cs",
+              "RelativeToolTip": "src\\SecureApi\\Program.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAIwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T05:19:09.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\SecureApi\\appsettings.json",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\appsettings.json",
+              "RelativeToolTip": "src\\SecureApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-25T06:48:46.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReportOwnerRequirement.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Authorization\\ReportOwnerRequirement.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Authorization\\ReportOwnerRequirement.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Authorization\\ReportOwnerRequirement.cs",
+              "RelativeToolTip": "src\\SecureApi\\Authorization\\ReportOwnerRequirement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T00:19:15.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthEndpoints.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Endpoints\\AuthEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Endpoints\\AuthEndpoints.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Endpoints\\AuthEndpoints.cs",
+              "RelativeToolTip": "src\\SecureApi\\Endpoints\\AuthEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T00:19:34.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SecureEndpoints.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Endpoints\\SecureEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Endpoints\\SecureEndpoints.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Endpoints\\SecureEndpoints.cs",
+              "RelativeToolTip": "src\\SecureApi\\Endpoints\\SecureEndpoints.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T00:19:47.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VulnerableEndpoints.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Endpoints\\VulnerableEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Endpoints\\VulnerableEndpoints.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Endpoints\\VulnerableEndpoints.cs",
+              "RelativeToolTip": "src\\SecureApi\\Endpoints\\VulnerableEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T00:19:50.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Services\\AuthService.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Services\\AuthService.cs",
+              "RelativeToolTip": "src\\SecureApi\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T00:23:45.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Services\\ReportService.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Services\\ReportService.cs",
+              "RelativeToolTip": "src\\SecureApi\\Services\\ReportService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowBQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T00:23:58.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IReportService.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Services\\IReportService.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Services\\IReportService.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Services\\IReportService.cs",
+              "RelativeToolTip": "src\\SecureApi\\Services\\IReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T00:23:52.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Services\\JwtService.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Services\\JwtService.cs",
+              "RelativeToolTip": "src\\SecureApi\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T00:23:55.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Report.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Models\\Report.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Models\\Report.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Models\\Report.cs",
+              "RelativeToolTip": "src\\SecureApi\\Models\\Report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T05:04:56.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Models\\LoginRequest.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "src\\SecureApi\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T05:06:30.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Models\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "src\\SecureApi\\Models\\LoginResponse.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session6-Security\\src\\SecureApi\\Models\\LoginResponse.cs",
+              "RelativeToolTip": "src\\SecureApi\\Models\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T05:07:21.717Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

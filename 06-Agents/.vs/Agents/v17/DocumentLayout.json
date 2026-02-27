@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session11-agents\\src\\agents.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|solutionrelative:src\\agents.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session11-agents\\src\\agents.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|solutionrelative:src\\agents.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session11-agents\\src\\agents.api\\endpoints\\agentendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|solutionrelative:src\\agents.api\\endpoints\\agentendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session11-agents\\src\\agents.api\\services\\openaiclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|solutionrelative:src\\agents.api\\services\\openaiclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session11-agents\\src\\agents.api\\agents.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|solutionrelative:src\\agents.api\\agents.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session11-agents\\src\\agents.api\\services\\agentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|solutionrelative:src\\agents.api\\services\\agentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session11-agents\\src\\agents.api\\tools\\storenotestool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|solutionrelative:src\\agents.api\\tools\\storenotestool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session11-agents\\src\\agents.api\\services\\agentmemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|solutionrelative:src\\agents.api\\services\\agentmemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session11-agents\\src\\agents.api\\tools\\searchtool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|solutionrelative:src\\agents.api\\tools\\searchtool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session11-agents\\src\\agents.api\\tools\\getweathertool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7248EB9-2A46-475E-A3A0-7C9107EDC9D5}|src\\Agents.Api\\Agents.Api.csproj|solutionrelative:src\\agents.api\\tools\\getweathertool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Agents.Api\\appsettings.json",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\appsettings.json",
+              "RelativeToolTip": "src\\Agents.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-27T06:39:17.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Agents.Api\\Program.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Program.cs",
+              "RelativeToolTip": "src\\Agents.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:37:06.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AgentEndpoints.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Endpoints\\AgentEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\Agents.Api\\Endpoints\\AgentEndpoints.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Endpoints\\AgentEndpoints.cs",
+              "RelativeToolTip": "src\\Agents.Api\\Endpoints\\AgentEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:36:58.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OpenAIClientService.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Services\\OpenAIClientService.cs",
+              "RelativeDocumentMoniker": "src\\Agents.Api\\Services\\OpenAIClientService.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Services\\OpenAIClientService.cs",
+              "RelativeToolTip": "src\\Agents.Api\\Services\\OpenAIClientService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwKMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T05:09:16.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Agents.Api",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Agents.Api.csproj",
+              "RelativeDocumentMoniker": "src\\Agents.Api\\Agents.Api.csproj",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Agents.Api.csproj",
+              "RelativeToolTip": "src\\Agents.Api\\Agents.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-27T05:09:47.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AgentService.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Services\\AgentService.cs",
+              "RelativeDocumentMoniker": "src\\Agents.Api\\Services\\AgentService.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Services\\AgentService.cs",
+              "RelativeToolTip": "src\\Agents.Api\\Services\\AgentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T04:47:24.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AgentMemory.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Services\\AgentMemory.cs",
+              "RelativeDocumentMoniker": "src\\Agents.Api\\Services\\AgentMemory.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Services\\AgentMemory.cs",
+              "RelativeToolTip": "src\\Agents.Api\\Services\\AgentMemory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T04:43:36.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StoreNotesTool.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Tools\\StoreNotesTool.cs",
+              "RelativeDocumentMoniker": "src\\Agents.Api\\Tools\\StoreNotesTool.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Tools\\StoreNotesTool.cs",
+              "RelativeToolTip": "src\\Agents.Api\\Tools\\StoreNotesTool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T04:33:38.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SearchTool.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Tools\\SearchTool.cs",
+              "RelativeDocumentMoniker": "src\\Agents.Api\\Tools\\SearchTool.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Tools\\SearchTool.cs",
+              "RelativeToolTip": "src\\Agents.Api\\Tools\\SearchTool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T04:30:40.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetWeatherTool.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Tools\\GetWeatherTool.cs",
+              "RelativeDocumentMoniker": "src\\Agents.Api\\Tools\\GetWeatherTool.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session11-Agents\\src\\Agents.Api\\Tools\\GetWeatherTool.cs",
+              "RelativeToolTip": "src\\Agents.Api\\Tools\\GetWeatherTool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T04:28:08.702Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

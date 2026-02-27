@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session7-databaseintegration\\src\\databaseintegration.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|solutionrelative:src\\databaseintegration.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session7-databaseintegration\\src\\databaseintegration.api\\services\\irediscacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|solutionrelative:src\\databaseintegration.api\\services\\irediscacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session7-databaseintegration\\src\\databaseintegration.api\\services\\rediscacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|solutionrelative:src\\databaseintegration.api\\services\\rediscacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session7-databaseintegration\\src\\databaseintegration.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|solutionrelative:src\\databaseintegration.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session7-databaseintegration\\src\\databaseintegration.api\\repositories\\dapperproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|solutionrelative:src\\databaseintegration.api\\repositories\\dapperproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session7-databaseintegration\\src\\databaseintegration.api\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|solutionrelative:src\\databaseintegration.api\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session7-databaseintegration\\src\\databaseintegration.api\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|solutionrelative:src\\databaseintegration.api\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session7-databaseintegration\\src\\databaseintegration.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|solutionrelative:src\\databaseintegration.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|f:\\#training\\training-dotnet-migration\\class6\\session7-databaseintegration\\src\\databaseintegration.api\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1E2F3A4-B5C6-7890-DEF1-234567890123}|src\\DatabaseIntegration.Api\\DatabaseIntegration.Api.csproj|solutionrelative:src\\databaseintegration.api\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RedisCacheService.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Services\\RedisCacheService.cs",
+              "RelativeDocumentMoniker": "src\\DatabaseIntegration.Api\\Services\\RedisCacheService.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Services\\RedisCacheService.cs",
+              "RelativeToolTip": "src\\DatabaseIntegration.Api\\Services\\RedisCacheService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T05:59:31.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRedisCacheService.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Services\\IRedisCacheService.cs",
+              "RelativeDocumentMoniker": "src\\DatabaseIntegration.Api\\Services\\IRedisCacheService.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Services\\IRedisCacheService.cs",
+              "RelativeToolTip": "src\\DatabaseIntegration.Api\\Services\\IRedisCacheService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T05:52:17.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\DatabaseIntegration.Api\\Program.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Program.cs",
+              "RelativeToolTip": "src\\DatabaseIntegration.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T05:30:30.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\DatabaseIntegration.Api\\appsettings.json",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\appsettings.json",
+              "RelativeToolTip": "src\\DatabaseIntegration.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-26T05:27:39.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DapperProductRepository.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Repositories\\DapperProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\DatabaseIntegration.Api\\Repositories\\DapperProductRepository.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Repositories\\DapperProductRepository.cs",
+              "RelativeToolTip": "src\\DatabaseIntegration.Api\\Repositories\\DapperProductRepository.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAABgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T04:48:41.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\DatabaseIntegration.Api\\Repositories\\IProductRepository.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "src\\DatabaseIntegration.Api\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T04:38:49.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EfProductRepository.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Repositories\\EfProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\DatabaseIntegration.Api\\Repositories\\EfProductRepository.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Repositories\\EfProductRepository.cs",
+              "RelativeToolTip": "src\\DatabaseIntegration.Api\\Repositories\\EfProductRepository.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T04:38:41.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Data\\Product.cs",
+              "RelativeDocumentMoniker": "src\\DatabaseIntegration.Api\\Data\\Product.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Data\\Product.cs",
+              "RelativeToolTip": "src\\DatabaseIntegration.Api\\Data\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T04:24:25.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\DatabaseIntegration.Api\\Data\\AppDbContext.cs",
+              "ToolTip": "F:\\#Training\\training-dotnet-migration\\class6\\Session7-DatabaseIntegration\\src\\DatabaseIntegration.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "src\\DatabaseIntegration.Api\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T04:24:23.124Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

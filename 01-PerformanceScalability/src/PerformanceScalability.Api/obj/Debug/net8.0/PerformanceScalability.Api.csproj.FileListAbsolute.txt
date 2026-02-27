@@ -1,0 +1,31 @@
+C:\Users\Admin\Desktop\New folder (5)\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Admin\Desktop\New folder (5)\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\New folder (5)\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\New folder (5)\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.AssemblyInfo.cs
+C:\Users\Admin\Desktop\New folder (5)\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\New folder (5)\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.MvcApplicationPartsAssemblyInfo.cache
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.GeneratedMSBuildEditorConfig.editorconfig
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.AssemblyInfoInputs.cache
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.AssemblyInfo.cs
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.csproj.CoreCompileInputs.cache
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.MvcApplicationPartsAssemblyInfo.cache
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\bin\Debug\net8.0\PerformanceScalability.Api.staticwebassets.endpoints.json
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\bin\Debug\net8.0\PerformanceScalability.Api.exe
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\bin\Debug\net8.0\PerformanceScalability.Api.deps.json
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\bin\Debug\net8.0\PerformanceScalability.Api.runtimeconfig.json
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\bin\Debug\net8.0\PerformanceScalability.Api.dll
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\bin\Debug\net8.0\PerformanceScalability.Api.pdb
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\scopedcss\bundle\PerformanceScalability.Api.styles.css
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\staticwebassets.build.json
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\staticwebassets.development.json
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.dll
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\refint\PerformanceScalability.Api.dll
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.pdb
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\PerformanceScalability.Api.genruntimeconfig.cache
+F:\#Training\training-dotnet-migration\class6\Session5-PerformanceScalability\src\PerformanceScalability.Api\obj\Debug\net8.0\ref\PerformanceScalability.Api.dll

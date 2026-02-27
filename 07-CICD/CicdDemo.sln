@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CicdDemo.Api", "src\CicdDemo.Api\CicdDemo.Api.csproj", "{0794CE92-2C13-4732-891B-D3B178CF1501}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CicdDemo.Tests", "tests\CicdDemo.Tests\CicdDemo.Tests.csproj", "{39FAD3C7-09C1-4019-B4A6-DEE398C4DAEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0794CE92-2C13-4732-891B-D3B178CF1501}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0794CE92-2C13-4732-891B-D3B178CF1501}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0794CE92-2C13-4732-891B-D3B178CF1501}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0794CE92-2C13-4732-891B-D3B178CF1501}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39FAD3C7-09C1-4019-B4A6-DEE398C4DAEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39FAD3C7-09C1-4019-B4A6-DEE398C4DAEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39FAD3C7-09C1-4019-B4A6-DEE398C4DAEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39FAD3C7-09C1-4019-B4A6-DEE398C4DAEB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C2381E31-FD38-4700-8BB7-3009EAC87E4E}
+	EndGlobalSection
+EndGlobal
